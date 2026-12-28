@@ -1,5 +1,6 @@
 package com.example.demo.dto.game;
 
+
 public record GameDto(
     Integer id,
     String title,
